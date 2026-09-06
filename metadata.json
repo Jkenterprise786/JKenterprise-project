@@ -1,0 +1,11 @@
+{
+  "name": "FitFusion",
+  "description": "Transform your fitness journey with workout tracking, health metrics, workout plans, and personalized coaching.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
